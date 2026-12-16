@@ -88,3 +88,9 @@ body {
     padding: 16px 16px calc(16px + var(--mobile-nav-height));
   }
 }
+.content p + p {
+  margin-top: 16px;
+}
+.content h2:not(:first-of-type) {
+  margin-top: 32px;
+}
