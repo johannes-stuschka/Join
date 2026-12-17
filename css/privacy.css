@@ -15,6 +15,7 @@ body {
 
 .content {
   flex: 1;
+  flex-direction: column;
   min-width: 0;
   padding: 56px 96px;
   overflow-y: auto;
@@ -91,6 +92,6 @@ body {
 .content p + p {
   margin-top: 16px;
 }
-.content h2:not(:first-of-type) {
+.content * + h2 {
   margin-top: 32px;
 }
